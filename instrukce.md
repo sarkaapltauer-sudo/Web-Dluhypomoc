@@ -153,9 +153,9 @@ Kolik vás to bude stát?
 Z vaší peněženky nepůjde ani koruna. Naše odměna je 20% z vymožených úroků a odpuštěných dluhů. Odměnu účtujeme až po zdárně vyřešeném a ukončeném případu, odečteme ji z vymožené částky, kterou obratem posíláme na váš účet.
 
 *Příklady z praxe*
-Obrátil se na nás gambler s prosbou o pomoc s vyřízením insolvence s tím, že dluží několika poskytovatelům rychlých půjček celkem 278.000,- Kč a nemá jiné řešení. Po analýze smluv a obratů však bylo zjištěno, že původní jistiny byly celkem jen 80.000,- a že věřitelům od roku 2023 již přeplatil 180.000,- Kč. Smlouvy jsme zneplatnili a zařídili smíry, kdy byly klientovi dluhy odpuštěny a společnosti mu vrátily přeplacené úroky 162.000,- Kč. Klientovi jsme tak ušetřili 360 tis. Kč.
+Obrátil se na nás gambler s prosbou o pomoc s vyřízením insolvence s tím, že dluží několika poskytovatelům rychlých půjček celkem 278.000,- Kč a nemá jiné řešení. Po analýze smluv a obratů však bylo zjištěno, že původní jistiny byly celkem jen 80.000,- a že věřitelům od roku 2023 již přeplatil 180.000,- Kč. Smlouvy jsme zneplatnili a zařídili smíry, kdy byly klientovi dluhy odpuštěny a společnosti mu vrátily přeplacené úroky 162.000,- Kč. Klientovi jsme tak ušetřili 440 tis. Kč.
 
-Obrátila se na nás maminka samoživitelka, která se dostala do dluhové pasti, kdy vytloukala půjčku půjčkou. Skončilo to půjčkou jistiny ve výši 40.000,- Kč a společnost po ní požadovala vrátit 75.000,- Kč. Společnosti však již 30.000,- Kč splatila, tedy na jistině dlužila už jen 10.000,- Kč. Skrze zneplatnění smluv jsme jí se společností dohodnuli splátkový kalendář na 11 měsíčních splátek po 11.000,- Kč. Klientce jsme tak ušetřili 64.000,- Kč.
+Obrátila se na nás maminka samoživitelka, která se dostala do dluhové pasti, kdy vytloukala půjčku půjčkou. Skončilo to půjčkou jistiny ve výši 40.000,- Kč a společnost po ní požadovala vrátit 75.000,- Kč. Společnosti však již 30.000,- Kč splatila, tedy na jistině dlužila už jen 10.000,- Kč. Skrze zneplatnění smluv jsme jí se společností dohodnuli splátkový kalendář na 11 měsíčních splátek po 1.000,- Kč. Klientce jsme tak ušetřili 64.000,- Kč.
 
 *Recenze*
 Děkuji, s vámi je ten život hned lehčí.
