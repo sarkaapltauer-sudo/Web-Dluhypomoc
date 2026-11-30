@@ -109,9 +109,6 @@ document.addEventListener('DOMContentLoaded', () => {
             header.classList.remove('header--scrolled');
         }
     });
-
-    // Handle resize to fix offset
-    window.addEventListener('resize', () => updateSlider(currentIndex));
 });
 
 /* CSS Class needed for animation (Adding via JS or ensuring it's in CSS) */

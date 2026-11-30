@@ -24,11 +24,64 @@
 
     <!-- Icons & Assets -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
 
     <!-- Favicon & Mobile Icons -->
     <link rel="icon" type="image/png" href="Favicon.png">
     <link rel="apple-touch-icon" href="Favicon.png">
+
+    <!-- Strukturovaná data pro vyhledávače -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Dluhypomoc",
+        "url": "https://dluhypomoc.cz/",
+        "logo": "https://dluhypomoc.cz/Logo_new.png",
+        "image": "https://dluhypomoc.cz/og-preview.png",
+        "description": "Pomoc lidem v dluhové pasti: řešení dluhů u nebankovních společností, vymáhání přeplacených úroků, zneplatnění nevýhodných smluv, oddlužení a insolvence.",
+        "email": "info@dluhypomoc.cz",
+        "founder": "Milan Kokta",
+        "taxID": "75569965",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Švermova 268",
+            "postalCode": "460 10",
+            "addressLocality": "Liberec 10",
+            "addressCountry": "CZ"
+        },
+        "areaServed": "CZ",
+        "sameAs": ["https://www.facebook.com/groups/646985588502008"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Kolik mě to bude stát?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Z vaší kapsy nepůjde ani koruna. Naši provizi si bereme z vymožených částek od úvěrujících společností." }
+            },
+            {
+                "@type": "Question",
+                "name": "S jakými půjčkami mi pomůžete?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Pomůžeme vám s půjčkami od nebankovních společností." }
+            },
+            {
+                "@type": "Question",
+                "name": "Mám několik úvěrů, vztahuje se na to služba také?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Ano, každý úvěr posoudíme zvlášť a navrhneme vám řešení." }
+            },
+            {
+                "@type": "Question",
+                "name": "Co když moje úvěry nevyřešíte, kolik mě to bude stát?",
+                "acceptedAnswer": { "@type": "Answer", "text": "V případě neúspěchu vám žádnou provizi neúčtujeme." }
+            }
+        ]
+    }
+    </script>
 </head>
 
 <body>
@@ -36,7 +89,7 @@
     <!-- Header -->
     <header class="header">
         <div class="container header__container">
-            <a href="#" class="logo">
+            <a href="#hero" class="logo">
                 <img src="Logo_new.png" alt="Dluhypomoc Logo" width="150" height="auto">
             </a>
             <nav class="nav">
@@ -142,28 +195,28 @@
                     <div class="feature-item">
                         <div class="feature-number"><i class="bi bi-check-lg"></i></div>
                         <div>
-                            <h4>Klient je pro nás na 1. místě</h4>
+                            <h3>Klient je pro nás na 1. místě</h3>
                             <p>Nečekáme, neodsuzujeme – jednáme.</p>
                         </div>
                     </div>
                     <div class="feature-item">
                         <div class="feature-number"><i class="bi bi-check-lg"></i></div>
                         <div>
-                            <h4>Zařídíme vše od A do Z</h4>
+                            <h3>Zařídíme vše od A do Z</h3>
                             <p>O nic se nemusíte starat, vše zajistíme za vás.</p>
                         </div>
                     </div>
                     <div class="feature-item">
                         <div class="feature-number"><i class="bi bi-check-lg"></i></div>
                         <div>
-                            <h4>Jednáme rychle</h4>
+                            <h3>Jednáme rychle</h3>
                             <p>Protože čas jsou peníze.</p>
                         </div>
                     </div>
                     <div class="feature-item">
                         <div class="feature-number"><i class="bi bi-check-lg"></i></div>
                         <div>
-                            <h4>Spolupracujeme s právní kanceláří</h4>
+                            <h3>Spolupracujeme s právní kanceláří</h3>
                             <p>Kryje nám záda při řešení složitějších případů.</p>
                         </div>
                     </div>

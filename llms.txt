@@ -1,11 +1,16 @@
 # Dluhypomoc.cz
 
-Webová stránka ponúkajúca pomoc ľuďom v dlhovej pasci.
-Hlavné služby:
-- Riešenie lichvárskych úrokov
-- Zneplatnenie nevýhodných zmlúv
-- Pomoc s nebankovými pôžičkami
-- Oddlženie a insolvencia
+Webová stránka nabízející pomoc lidem v dluhové pasti.
+
+Hlavní služby:
+- Řešení lichvářských úroků a vymáhání přeplacených úroků
+- Zneplatnění nevýhodných smluv
+- Pomoc s nebankovními půjčkami a vymáhacími agenturami
+- Vyjednání splátkových kalendářů
+- Oddlužení a insolvence
+
+Odměna: 20 % z vymožených úroků a odpuštěných dluhů, účtuje se až po úspěšném vyřešení případu.
 
 Kontakt: info@dluhypomoc.cz
-Lokalita: Liberec, Česká republika
+Adresa: Švermova 268, 460 10 Liberec 10, Česká republika
+Zásady ochrany osobních údajů: https://dluhypomoc.cz/zasady-zpracovani-osobnich-udaju/
